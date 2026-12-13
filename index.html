@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>আইনবন্ধু</title>
+<meta name="claude:search" content="আইনবন্ধু একটি বাংলা ও ইংরেজি ভাষার আইন-সহায়ক ওয়েব অ্যাপ। সংবিধানের অনুচ্ছেদ সহজ ভাষায় পড়া, সমস্যা লিখে খোঁজা, জেলাভিত্তিক আদালতের তথ্য, শহর ফি ও ভাষা অনুযায়ী আইনজীবী খোঁজা, অ্যাপয়েন্টমেন্ট নেওয়া এবং কীওয়ার্ডভিত্তিক সহকারীর সাথে কথা বলা যায়। মোবাইল-ফ্রেন্ডলি legal aid directory বা law explainer app।">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f6b4f"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f6f4ee;--card:#fff;--tx:#1d2a24;--mut:#5d6b63;--pri:#0f6b4f;--pri2:#e3f2ec;--bd:#dcd8cc;--acc:#b8862b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a16;--card:#1b2620;--tx:#e8efe9;--mut:#9fb0a5;--pri:#4cc79b;--pri2:#1f3a2f;--bd:#2c3b33;--acc:#e0b055}}
+:root[data-theme="dark"]{--bg:#121a16;--card:#1b2620;--tx:#e8efe9;--mut:#9fb0a5;--pri:#4cc79b;--pri2:#1f3a2f;--bd:#2c3b33;--acc:#e0b055}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.7 "Hind Siliguri",system-ui,sans-serif}
+header{background:var(--pri);color:#fff;padding:18px 16px 14px;text-align:center}
+:root[data-theme="dark"] header,:root:not([data-theme="light"]) header{color:#0b1a13}
+@media (prefers-color-scheme:light){header{color:#fff}}
+header h1{margin:0;font-size:28px}header p{margin:2px 0 0;font-size:15px;opacity:.9}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--card);border-bottom:1px solid var(--bd);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav button{flex:0 0 auto;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;padding:8px 16px;border-radius:999px;cursor:pointer}
+nav button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+:root[data-theme="dark"] nav button.on{color:#0b1a13}
+main{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin:0 0 12px}
+.card h3{margin:0 0 4px;font-size:19px}
+.tag{display:inline-block;background:var(--pri2);color:var(--pri);border-radius:8px;padding:0 10px;font-size:14px;margin:2px 4px 2px 0}
+.ex{background:var(--pri2);border-left:4px solid var(--acc);padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:16px}
+input,select{width:100%;font:inherit;padding:13px 14px;border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);margin:0 0 10px}
+input:focus,select:focus{outline:none;border-color:var(--pri)}
+.btn{display:inline-block;border:0;background:var(--pri);color:#fff;font:inherit;font-weight:600;padding:12px 20px;border-radius:12px;cursor:pointer}
+:root[data-theme="dark"] .btn{color:#0b1a13}
+.btn.o{background:transparent;border:2px solid var(--pri);color:var(--pri)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.mut{color:var(--mut);font-size:15px}
+.chips button{border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;margin:0 6px 8px 0;cursor:pointer}
+.disc{font-size:14px;color:var(--mut);text-align:center;margin-top:24px}
+.ok{background:var(--pri2);padding:10px 14px;border-radius:10px;margin-bottom:12px;font-weight:600}
+.lg{position:absolute;right:12px;top:12px;background:rgba(255,255,255,.2);border:1px solid currentColor;color:inherit;font:inherit;font-size:14px;padding:3px 12px;border-radius:999px;cursor:pointer}
+header{position:relative}
+.mu{background:var(--pri2);border:1px solid var(--pri);margin:6px 0 6px 18%;padding:8px 12px;border-radius:12px}
+.mb{background:var(--card);border:1px solid var(--bd);margin:6px 18% 6px 0;padding:8px 12px;border-radius:12px}
+.av{width:46px;height:46px;border-radius:50%;background:var(--pri2);color:var(--pri);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;float:left;margin-right:12px}
+label{font-size:15px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><button class="lg" id="lgb" onclick="lang()">English</button><h1>⚖️ আইনবন্ধু</h1><p id="hs">সহজ ভাষায় আইন, অধিকার ও আইনজীবীর সন্ধান</p></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<script>
+var ARTS=[
+{n:27,t:"আইনের দৃষ্টিতে সমতা",s:"সব নাগরিক আইনের চোখে সমান এবং সমান আইনি সুরক্ষা পাওয়ার অধিকারী।",e:"ধনী বা গরিব, সবার বিরুদ্ধে একই আইনে বিচার হবে।",k:"সমতা বৈষম্য সমান",c:"জেলা ও দায়রা জজ আদালত",l:"দেওয়ানি"},
+{n:31,t:"আইনের আশ্রয়লাভের অধিকার",s:"আইনের আশ্রয় পাওয়া প্রত্যেক নাগরিকের অধিকার। আইন ছাড়া কারও জীবন, স্বাধীনতা, সম্পত্তির ক্ষতি করা যাবে না।",e:"আইন না মেনে কেউ আপনার বাড়ি দখল বা আপনাকে আটকাতে পারে না।",k:"দখল আশ্রয় সুরক্ষা",c:"জেলা ও দায়রা জজ আদালত",l:"দেওয়ানি"},
+{n:32,t:"জীবন ও ব্যক্তিস্বাধীনতার অধিকার",s:"আইনানুযায়ী ছাড়া কারও জীবন ও ব্যক্তিস্বাধীনতা কেড়ে নেওয়া যাবে না।",e:"কোনো কারণ ছাড়া কাউকে তুলে নিয়ে আটকে রাখা যাবে না।",k:"জীবন স্বাধীনতা আটক",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:33,t:"গ্রেফতার ও আটক সম্পর্কে রক্ষাকবচ",s:"গ্রেফতারের কারণ জানানো হবে, আইনজীবীর পরামর্শ নেওয়ার সুযোগ দিতে হবে এবং গ্রেফতারের ২৪ ঘণ্টার মধ্যে ম্যাজিস্ট্রেটের সামনে হাজির করতে হবে।",e:"গ্রেফতার হলে প্রথমে কারণ জানতে চান, আইনজীবীকে খবর দিন, ২৪ ঘণ্টার মধ্যে ম্যাজিস্ট্রেটের সামনে নেওয়ার দাবি করুন।",k:"গ্রেফতার আটক পুলিশ থানা মামলা",c:"ম্যাজিস্ট্রেট আদালত",l:"ফৌজদারি"},
+{n:35,t:"বিচার ও দণ্ড সম্পর্কে রক্ষণ",s:"দ্রুত ও প্রকাশ্য বিচার পাওয়ার অধিকার আছে। একই অপরাধে দুইবার শাস্তি হয় না, এবং নির্যাতন বা নিষ্ঠুর শাস্তি নিষিদ্ধ।",e:"থানায় বা হাজতে নির্যাতন করা সংবিধানবিরোধী।",k:"বিচার নির্যাতন শাস্তি",c:"ম্যাজিস্ট্রেট আদালত",l:"ফৌজদারি"},
+{n:39,t:"চিন্তা, বিবেক ও বাক্‌স্বাধীনতা",s:"নিজের মত প্রকাশ করা এবং সংবাদপত্রের স্বাধীনতা সংবিধান স্বীকৃত, তবে যুক্তিসঙ্গত বিধিনিষেধ থাকতে পারে।",e:"একজন সাংবাদিক সত্য তথ্য প্রকাশের অধিকার রাখেন।",k:"মতপ্রকাশ সাংবাদিক সংবাদ বাকস্বাধীনতা",c:"জেলা ও দায়রা জজ আদালত",l:"সাংবিধানিক"},
+{n:42,t:"সম্পত্তির অধিকার",s:"আইনের কর্তৃত্ব ছাড়া কারও সম্পত্তি অধিগ্রহণ বা দখল করা যাবে না।",e:"জমি জোর করে দখল হলে দেওয়ানি মামলা করা যায়।",k:"জমি সম্পত্তি দখল বিরোধ",c:"দেওয়ানি আদালত বা গ্রাম আদালত",l:"দেওয়ানি"},
+{n:43,t:"গোপনীয়তার অধিকার",s:"নিজের বাড়ি ও চিঠিপত্র বা যোগাযোগের গোপনীয়তা রক্ষার অধিকার আছে।",e:"অনুমতি ছাড়া কারও ফোনের কথা বা বার্তা ফাঁস করা অন্যায়।",k:"গোপনীয়তা ফোন তথ্য",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:44,t:"মৌলিক অধিকার বলবৎকরণ",s:"মৌলিক অধিকার লঙ্ঘিত হলে প্রতিকারের জন্য হাইকোর্ট বিভাগে যাওয়ার অধিকার সংবিধান দিয়েছে।",e:"অধিকার লঙ্ঘন হলে আইনজীবীর মাধ্যমে হাইকোর্টে রিট করা যায়।",k:"রিট হাইকোর্ট অধিকার",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"}];
+ARTS=ARTS.concat([
+{n:26,t:"মৌলিক অধিকারের সাথে অসংগত আইন বাতিল",s:"মৌলিক অধিকারের সঙ্গে অসংগত কোনো আইন সেই অসংগতির মাত্রায় বাতিল বলে গণ্য হবে।",e:"কোনো আইন নাগরিকের মৌলিক অধিকার কেড়ে নিলে আদালতে তা চ্যালেঞ্জ করা যায়।",k:"আইন বাতিল অধিকার",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:28,t:"বৈষম্য নিষিদ্ধ",s:"ধর্ম, গোষ্ঠী, বর্ণ, নারীপুরুষভেদ বা জন্মস্থানের কারণে রাষ্ট্র কোনো নাগরিকের প্রতি বৈষম্য করবে না।",e:"নারী বলে চাকরিতে বা সুযোগে বাদ দেওয়া সংবিধান-বিরোধী।",k:"বৈষম্য নারী ধর্ম চাকরি",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:36,t:"চলাফেরার স্বাধীনতা",s:"আইনসাপেক্ষে দেশের সর্বত্র অবাধ চলাফেরা, বসবাস এবং দেশ ত্যাগ ও ফিরে আসার অধিকার আছে।",e:"যুক্তিসঙ্গত কারণ ছাড়া কাউকে দেশের ভেতরে বা বাইরে যেতে আটকানো যায় না।",k:"চলাফেরা ভ্রমণ ভিসা",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:37,t:"সমাবেশের স্বাধীনতা",s:"আইনসাপেক্ষে জনশৃঙ্খলার স্বার্থে যুক্তিসঙ্গত বাধানিষেধ সাপেক্ষে শান্তিপূর্ণ ও নিরস্ত্র সমাবেশের অধিকার আছে।",e:"শান্তিপূর্ণ সভা বা মানববন্ধন করা নাগরিকের অধিকার।",k:"সমাবেশ মিছিল সভা",c:"হাইকোর্ট বিভাগ",l:"সাংবিধানিক"},
+{n:38,t:"সংগঠনের স্বাধীনতা",s:"আইনসাপেক্ষে সমিতি বা সংগঠন গড়ার ও তাতে যোগ দেওয়ার অধিকার আছে।",e:"শ্রমিকরা ইউনিয়ন বা ক্লাব, সমিতি গঠন করতে পারেন।",k:"সংগঠন সমিতি ইউনিয়ন",c:"শ্রম আদালত",l:"শ্রম"},
+{n:40,t:"পেশা বা বৃত্তির স্বাধীনতা",s:"আইনসাপেক্ষে যেকোনো বৈধ পেশা বা ব্যবসা করার অধিকার আছে।",e:"আইনসম্মত ব্যবসা করতে কাউকে অন্যায়ভাবে বাধা দেওয়া যায় না।",k:"পেশা ব্যবসা চাকরি বেতন",c:"শ্রম আদালত",l:"শ্রম"}
+]).sort(function(a,b){return a.n-b.n});
+var L="bn";try{L=localStorage.getItem("ain_l")==="en"?"en":"bn"}catch(e){}
+function T(b,e){return L==="en"?e:b}
+function bn(n){return String(n).replace(/\d/g,function(d){return "০১২৩৪৫৬৭৮৯"[d]})}
+function nm(n){return L==="en"?n:bn(n)}
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var EN={26:["Inconsistent laws are void","Any law inconsistent with fundamental rights is void to the extent of that inconsistency."],27:["Equality before law","All citizens are equal before law and entitled to equal protection of law."],28:["No discrimination","The State shall not discriminate on grounds of religion, race, caste, sex or place of birth."],31:["Right to protection of law","Everyone has the right to the protection of law and to be treated in accordance with law."],32:["Protection of life and personal liberty","No person shall be deprived of life or personal liberty except in accordance with law."],33:["Safeguards on arrest and detention","An arrested person must be told the grounds, may consult a lawyer, and must be produced before a magistrate within 24 hours."],35:["Protection in trial and punishment","Right to a speedy and public trial; no double punishment; no torture or cruel punishment."],36:["Freedom of movement","Subject to law, freedom to move, to reside, and to leave and return to the country."],37:["Freedom of assembly","Subject to reasonable restrictions, the right to assemble peacefully and without arms."],38:["Freedom of association","Subject to law, the right to form associations or unions."],39:["Freedom of thought and speech","Freedom of thought, conscience, speech and the press, subject to reasonable restrictions."],40:["Freedom of profession","Subject to law, the right to any lawful profession or business."],42:["Right to property","No property may be acquired or possessed except by authority of law."],43:["Right to privacy","Right to privacy of home and correspondence, subject to law."],44:["Enforcement of fundamental rights","The right to move the High Court Division to enforce fundamental rights."]};
+var EE={26:"If a law takes away a basic right, it can be challenged in court.",27:"Rich or poor, everyone is tried under the same law.",28:"Excluding someone from a job because she is a woman is unconstitutional.",31:"No one can seize your home or detain you without following the law.",32:"No one can be picked up and held without lawful reason.",33:"If arrested, ask the reason, call a lawyer, and demand to be taken to a magistrate within 24 hours.",35:"Torture at a police station or in custody is unconstitutional.",36:"No one can stop you from travelling without a lawful reason.",37:"Holding a peaceful meeting or human chain is a right.",38:"Workers can form a union, club or society.",39:"A journalist has the right to publish true information.",40:"No one can unlawfully stop you from running a lawful business.",42:"If your land is forcibly occupied, you can file a civil suit.",43:"Leaking someone's phone calls or messages without permission is wrong.",44:"If a right is violated, a lawyer can file a writ in the High Court."};
+var CE={"হাইকোর্ট বিভাগ":"High Court Division","জেলা ও দায়রা জজ আদালত":"District & Sessions Judge Court","ম্যাজিস্ট্রেট আদালত":"Magistrate Court","দেওয়ানি আদালত বা গ্রাম আদালত":"Civil or Village Court","শ্রম আদালত":"Labour Court"};
+var SE={"সব":"All","ফৌজদারি":"Criminal","দেওয়ানি":"Civil","পারিবারিক":"Family","সাংবিধানিক":"Constitutional","শ্রম":"Labour"};
+var CI={"সব":"All","ঢাকা":"Dhaka","চট্টগ্রাম":"Chattogram","রাজশাহী":"Rajshahi","খুলনা":"Khulna","সিলেট":"Sylhet"};
+var KW={arrest:"গ্রেফতার",police:"পুলিশ",land:"জমি",property:"সম্পত্তি",privacy:"গোপনীয়তা",speech:"মতপ্রকাশ",writ:"রিট",equality:"সমতা",discriminat:"বৈষম্য",movement:"চলাফেরা",assembly:"সমাবেশ",salary:"বেতন",job:"চাকরি",torture:"নির্যাতন"};
+var CT=[["সুপ্রিম কোর্ট","Supreme Court","দেশের সর্বোচ্চ আদালত। হাইকোর্ট বিভাগ ও আপিল বিভাগ নিয়ে গঠিত। সাংবিধানিক ও রিট বিষয় এখানে।","The highest court, with the High Court Division and the Appellate Division. Constitutional and writ matters go here."],["জেলা ও দায়রা জজ আদালত","District & Sessions Judge Court","প্রতি জেলায় দেওয়ানি ও ফৌজদারি মামলার প্রধান আদালত।","The main court for civil and criminal cases in each district."],["ম্যাজিস্ট্রেট আদালত","Magistrate Court","গ্রেফতার, জামিন ও সাধারণ ফৌজদারি মামলার শুরুর ধাপ।","First stage for arrest, bail and ordinary criminal cases."],["পারিবারিক আদালত","Family Court","বিবাহবিচ্ছেদ, দেনমোহর, ভরণপোষণ ও সন্তানের অভিভাবকত্ব।","Divorce, dower, maintenance and child custody."],["শ্রম আদালত","Labour Court","বেতন, চাকরিচ্যুতি ও কারখানার শ্রমিক বিরোধ।","Wages, dismissal and factory labour disputes."],["গ্রাম আদালত","Village Court","ইউনিয়ন পরিষদের ছোটখাটো স্থানীয় বিরোধ দ্রুত ও কম খরচে মেটানো।","Quick, low-cost settlement of minor local disputes at Union Parishad level."]];
+var LW=[
+{n:"অ্যাডভোকেট রহিমা খাতুন",en:"Adv. Rahima Khatun",s:"পারিবারিক",c:"ঢাকা",b:"নমুনা-১০০১",f:1000,g:"be"},
+{n:"অ্যাডভোকেট করিম উদ্দিন",en:"Adv. Karim Uddin",s:"ফৌজদারি",c:"ঢাকা",b:"নমুনা-১০০২",f:1500,g:"b"},
+{n:"অ্যাডভোকেট নুসরাত জাহান",en:"Adv. Nusrat Jahan",s:"দেওয়ানি",c:"চট্টগ্রাম",b:"নমুনা-১০০৩",f:800,g:"be"},
+{n:"অ্যাডভোকেট মাহমুদ হাসান",en:"Adv. Mahmud Hasan",s:"সাংবিধানিক",c:"ঢাকা",b:"নমুনা-১০০৪",f:2000,g:"be"},
+{n:"অ্যাডভোকেট সালমা আক্তার",en:"Adv. Salma Akter",s:"শ্রম",c:"খুলনা",b:"নমুনা-১০০৫",f:500,g:"b"},
+{n:"অ্যাডভোকেট তানভীর আহমেদ",en:"Adv. Tanvir Ahmed",s:"ফৌজদারি",c:"রাজশাহী",b:"নমুনা-১০০৬",f:1000,g:"b"},
+{n:"অ্যাডভোকেট ফারহানা ইসলাম",en:"Adv. Farhana Islam",s:"দেওয়ানি",c:"সিলেট",b:"নমুনা-১০০৭",f:1200,g:"be"}];
+var DI="ঢাকা|Dhaka,গাজীপুর|Gazipur,নারায়ণগঞ্জ|Narayanganj,নরসিংদী|Narsingdi,মানিকগঞ্জ|Manikganj,মুন্সীগঞ্জ|Munshiganj,কিশোরগঞ্জ|Kishoreganj,টাঙ্গাইল|Tangail,ফরিদপুর|Faridpur,গোপালগঞ্জ|Gopalganj,মাদারীপুর|Madaripur,রাজবাড়ী|Rajbari,শরীয়তপুর|Shariatpur,চট্টগ্রাম|Chattogram,কক্সবাজার|Cox’s Bazar,কুমিল্লা|Cumilla,ফেনী|Feni,ব্রাহ্মণবাড়িয়া|Brahmanbaria,চাঁদপুর|Chandpur,লক্ষ্মীপুর|Lakshmipur,নোয়াখালী|Noakhali,খাগড়াছড়ি|Khagrachhari,রাঙামাটি|Rangamati,বান্দরবান|Bandarban,রাজশাহী|Rajshahi,নাটোর|Natore,নওগাঁ|Naogaon,চাঁপাইনবাবগঞ্জ|Chapainawabganj,পাবনা|Pabna,সিরাজগঞ্জ|Sirajganj,বগুড়া|Bogura,জয়পুরহাট|Joypurhat,খুলনা|Khulna,বাগেরহাট|Bagerhat,সাতক্ষীরা|Satkhira,যশোর|Jashore,ঝিনাইদহ|Jhenaidah,মাগুরা|Magura,নড়াইল|Narail,কুষ্টিয়া|Kushtia,চুয়াডাঙ্গা|Chuadanga,মেহেরপুর|Meherpur,বরিশাল|Barishal,ঝালকাঠি|Jhalokati,পটুয়াখালী|Patuakhali,পিরোজপুর|Pirojpur,ভোলা|Bhola,বরগুনা|Barguna,সিলেট|Sylhet,মৌলভীবাজার|Moulvibazar,হবিগঞ্জ|Habiganj,সুনামগঞ্জ|Sunamganj,রংপুর|Rangpur,দিনাজপুর|Dinajpur,গাইবান্ধা|Gaibandha,কুড়িগ্রাম|Kurigram,লালমনিরহাট|Lalmonirhat,নীলফামারী|Nilphamari,পঞ্চগড়|Panchagarh,ঠাকুরগাঁও|Thakurgaon,ময়মনসিংহ|Mymensingh,জামালপুর|Jamalpur,শেরপুর|Sherpur,নেত্রকোণা|Netrokona".split(",");
+var TABS=[["home","🔍","খুঁজুন","Search"],["const","📖","সংবিধান","Constitution"],["law","👨‍⚖️","আইনজীবী","Lawyers"],["court","🏛️","আদালত","Courts"],["bot","🤖","সহকারী","Assistant"],["emg","🚨","জরুরি","Emergency"],["sav","⭐","সংরক্ষিত","Saved"],["appt","📅","অ্যাপয়েন্টমেন্ট","Bookings"]];
+var cur="home",q="",sp="সব",ct="সব",fe="সব",lg="সব",di=0,msg="",APPT=[],SAV=[],CH=[];
+try{APPT=JSON.parse(localStorage.getItem("ain_appt")||"[]")}catch(e){APPT=[]}
+try{SAV=JSON.parse(localStorage.getItem("ain_sav")||"[]")}catch(e){SAV=[]}
+function sv(){try{localStorage.setItem("ain_appt",JSON.stringify(APPT))}catch(e){}}
+function sl(x){return L==="en"?(SE[x]||x):x}
+function go(t){cur=t;msg="";if(location.hash!=="#"+t)location.hash=t;draw()}
+function lang(){L=L==="bn"?"en":"bn";try{localStorage.setItem("ain_l",L)}catch(e){}draw()}
+function pick(s){sp=s;ct="সব";go("law")}
+function find(t){t=t.trim().toLowerCase();for(var w in KW)t=t.replace(new RegExp(w+"\\w*","g"),KW[w]);if(!t)return[];
+var num=t.replace(/[০-৯]/g,function(d){return "০১২৩৪৫৬৭৮৯".indexOf(d)}).replace(/\D/g,"");
+return ARTS.filter(function(a){return (num&&String(a.n)===num)||(a.t+a.s+a.k+a.e).indexOf(t)>-1||t.split(/\s+/).some(function(w){return w.length>1&&(a.k+a.t).indexOf(w)>-1})})}
+function artCard(a){var en=L==="en",x=EN[a.n]||["",""];
+return '<div class="card"><h3>'+T('অনুচ্ছেদ ','Article ')+nm(a.n)+': '+(en?x[0]:a.t)+'</h3><div>'+(en?x[1]:a.s)+'</div>'+'<div class="ex">💡 '+T('উদাহরণ: '+a.e,'Example: '+EE[a.n])+'</div>'+'<div class="row"><span class="tag">🏛️ '+(en?CE[a.c]||a.c:a.c)+'</span><span class="tag">👨‍⚖️ '+sl(a.l)+T(' আইনজীবী',' lawyer')+'</span></div><div class="row"><button class="btn o" onclick="pick(\''+a.l+'\')">'+T('আইনজীবী দেখুন','Find lawyers')+'</button><button class="btn o" onclick="tog('+a.n+')">'+(SAV.indexOf(a.n)>-1?'★ '+T('সংরক্ষিত','Saved'):'☆ '+T('সংরক্ষণ','Save'))+'</button><button class="btn o" onclick="shr('+a.n+')">↗ '+T('শেয়ার','Share')+'</button></div></div>'}
+function tog(n){var i=SAV.indexOf(n);if(i>-1)SAV.splice(i,1);else SAV.push(n);try{localStorage.setItem("ain_sav",JSON.stringify(SAV))}catch(e){}draw()}
+function shr(n){var a=ARTS.filter(function(x){return x.n===n})[0],x=EN[n],t=L==="en"?"Ainbondhu: Article "+n+" - "+x[0]+"\n"+x[1]:"আইনবন্ধু: অনুচ্ছেদ "+bn(n)+" - "+a.t+"\n"+a.s;
+if(navigator.share){navigator.share({title:"আইনবন্ধু",text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).catch(function(){})}}
+function home(){var ch=L==="en"?["arrest","land","privacy","writ","speech"]:["গ্রেফতার","জমি","গোপনীয়তা","রিট","মতপ্রকাশ"];
+return '<div class="card"><h3>'+T('আপনার সমস্যা বা অনুচ্ছেদ নম্বর লিখুন','Type your problem or article number')+'</h3><input id="q" placeholder="'+T('যেমন: গ্রেফতার, জমি দখল, ৩৩','e.g. arrest, land, 33')+'" value="'+esc(q)+'" oninput="q=this.value;res()"><div class="chips">'+ch.map(function(x){return '<button onclick="q=\''+x+'\';draw()">'+x+'</button>'}).join("")+'</div></div><div id="res"></div>'}
+function res(){var r=find(q),el=$("res");if(!el)return;el.innerHTML=!q.trim()?'<p class="mut">'+T('উপরে লিখে খুঁজুন। অনুচ্ছেদ, আদালত ও আইনজীবীর ধরন একসাথে দেখাবে।','Type above to see the article, court and type of lawyer together.')+'</p>':r.length?r.map(artCard).join(""):'<p class="mut">'+T('কিছু পাওয়া যায়নি। অন্য শব্দে চেষ্টা করুন।','Nothing found. Try other words.')+'</p>'}
+function cons(){return ARTS.map(artCard).join("")}
+function sel(a,c,lab,f){return '<select onchange="'+f+'=this.value;draw()">'+a.map(function(x){return '<option value="'+x+'"'+(x===c?' selected':'')+'>'+lab(x)+'</option>'}).join("")+'</select>'}
+function law(){var l=LW.filter(function(x){return (sp==="সব"||x.s===sp)&&(ct==="সব"||x.c===ct)&&(fe==="সব"||x.f<=+fe)&&(lg==="সব"||x.g==="be")});
+return '<div class="card"><label>'+T('বিষয়','Specialty')+'</label>'+sel(["সব","ফৌজদারি","দেওয়ানি","পারিবারিক","সাংবিধানিক","শ্রম"],sp,sl,"sp")+'<label>'+T('শহর','City')+'</label>'+sel(["সব","ঢাকা","চট্টগ্রাম","রাজশাহী","খুলনা","সিলেট"],ct,function(x){return L==="en"?CI[x]:x},"ct")+'<label>'+T('পরামর্শ ফি','Consultation fee')+'</label>'+sel(["সব","1000","2000"],fe,function(x){return x==="সব"?T("সব","Any"):T("সর্বোচ্চ ৳"+bn(x),"Up to ৳"+x)},"fe")+'<label>'+T('ভাষা','Language')+'</label>'+sel(["সব","en"],lg,function(x){return x==="সব"?T("সব ভাষা","Any language"):"English"},"lg")+'</div><p class="mut">'+T('দ্রষ্টব্য: নিচের তালিকা ডেমোর নমুনা তথ্য, ফিও নমুনা।','Note: this list and the fees are sample demo data.')+'</p>'+(l.length?l.map(function(x){var i=LW.indexOf(x),nn=L==="en"?x.en:x.n;return '<div class="card"><div class="av">'+(L==="en"?x.en.replace("Adv. ","")[0]:x.n.replace("অ্যাডভোকেট ","")[0])+'</div><h3>'+nn+'</h3><span class="tag">'+sl(x.s)+'</span><span class="tag">📍 '+(L==="en"?CI[x.c]:x.c)+'</span><span class="tag">💬 '+(x.g==="be"?T("বাংলা, English","Bangla, English"):T("বাংলা","Bangla"))+'</span><div class="mut">'+T('ফি (নমুনা): ৳','Fee (sample): ৳')+nm(x.f)+' • '+T('বার কাউন্সিল নম্বর: '+x.b,'Bar Council no.: SAMPLE-'+(1001+i))+'</div><div class="row" style="clear:both"><button class="btn" onclick="book('+i+')">📅 '+T('অ্যাপয়েন্টমেন্ট নিন','Book appointment')+'</button></div></div>'}).join(""):'<p class="mut">'+T('এই শর্তে কোনো আইনজীবী নেই।','No lawyers match.')+'</p>')}
+function court(){var d=DI[di].split("|"),n=T(d[0],d[1]);
+return '<div class="card"><h3>'+T('আপনার জেলা বেছে নিন','Choose your district')+'</h3><select onchange="di=+this.value;draw()">'+DI.map(function(x,i){var p=x.split("|");return '<option value="'+i+'"'+(i===di?' selected':'')+'>'+T(p[0],p[1])+'</option>'}).join("")+'</select><p>'+T('প্রতিটি জেলায় সাধারণত যেসব আদালত পাবেন:','Courts you will usually find in every district:')+'</p><ul style="margin:4px 0;padding-left:20px"><li>'+T('জেলা ও দায়রা জজ আদালত (দেওয়ানি ও ফৌজদারি)','District & Sessions Judge Court (civil and criminal)')+'</li><li>'+T('ম্যাজিস্ট্রেট আদালত','Magistrate Court')+'</li><li>'+T('পারিবারিক আদালত','Family Court')+'</li><li>'+T('গ্রাম আদালত (ইউনিয়ন পরিষদ পর্যায়ে)','Village Court (at Union Parishad level)')+'</li></ul><div class="row"><a class="btn" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(d[1]+' District Judge Court Bangladesh')+'">🗺️ '+T(n+' জজ আদালত ম্যাপে খুঁজুন','Find '+n+' Judge Court on map')+'</a></div><p class="mut">'+T('সঠিক ঠিকানা ও সময় আদালতের অফিস বা supremecourt.gov.bd থেকে নিশ্চিত করুন।','Confirm the exact address and hours with the court office or supremecourt.gov.bd.')+'</p></div>'+CT.map(function(c){return '<div class="card"><h3>🏛️ '+T(c[0],c[1])+'</h3><div>'+T(c[2],c[3])+'</div></div>'}).join("")}
+function bot(){return '<p class="mut">'+T('🤖 এটি AI সহকারী। বাংলা বা English, যে ভাষায় সুবিধা সেই ভাষায় লিখুন। এটি সাধারণ তথ্য, আইনি পরামর্শ নয়।','🤖 AI assistant. Write in Bangla or English, whichever you prefer. This is general information, not legal advice.')+'</p><div id="log"></div><div class="row" style="flex-wrap:nowrap"><input id="cq" style="flex:1;margin:0" placeholder="'+T('যেমন: পুলিশ গ্রেফতার করেছে, কী করব?','e.g. Police arrested my brother. What now?')+'" onkeydown="if(event.key===\'Enter\')send()"><button class="btn" onclick="send()">'+T('পাঠান','Send')+'</button></div>'}
+function reply(t){var r=find(t),h="",en=L==="en";
+if(/খরচ|টাকা|বিনামূল্য|ফ্রি|cost|free|afford/i.test(t))h+=T("আর্থিক সমস্যা থাকলে জাতীয় আইনগত সহায়তা হেল্পলাইন 16430-এ কল করে সরকারি আইনি সহায়তার কথা জিজ্ঞেস করতে পারেন।","If cost is a problem, call the National Legal Aid helpline 16430 and ask about government legal aid.")+"<br><br>";
+if(/বিবাহ|তালাক|দেনমোহর|ভরণপোষণ|divorce|marriage|custody|maintenance/i.test(t))h+=T("পারিবারিক বিষয়ে পারিবারিক আদালত ও পারিবারিক আইনজীবী উপযুক্ত।","For family matters, see the Family Court and a family lawyer.")+"<br><br>";
+if(/বেতন|শ্রমিক|ছাঁটাই|wage|worker|dismiss/i.test(t))h+=T("শ্রম বিরোধে শ্রম আদালত ও শ্রম আইনজীবী উপযুক্ত।","For labour disputes, see the Labour Court and a labour lawyer.")+"<br><br>";
+r.slice(0,2).forEach(function(a){var x=EN[a.n];h+='<b>'+T('অনুচ্ছেদ ','Article ')+nm(a.n)+': '+(en?x[0]:a.t)+'</b><br>'+(en?x[1]:a.s)+'<br>🏛️ '+(en?CE[a.c]||a.c:a.c)+' • 👨‍⚖️ '+sl(a.l)+'<br><br>'});
+if(!h)h=T("ঠিক বুঝতে পারিনি। 'গ্রেফতার', 'জমি দখল' বা 'গোপনীয়তা'-র মতো শব্দ দিয়ে লিখে দেখুন।","I did not understand. Try words like arrest, land, privacy or writ.")+"<br><br>";
+return h+'<span class="mut">'+T("সাধারণ তথ্য, আইনি পরামর্শ নয়।","General information, not legal advice.")+'</span>'}
+var BUSY=false;
+function fmt(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>")}
+function logr(){var l=$("log");if(!l)return;l.innerHTML=(CH.length?CH:[{u:0,h:T("স্বাগতম! আপনার আইনি সমস্যাটি বাংলা বা English-এ লিখুন।","Welcome! Describe your legal problem in Bangla or English.")}]).map(function(m){return '<div class="'+(m.u?'mu':'mb')+'">'+m.h+'</div>'}).join("")+(BUSY?'<div class="mb mut">'+T("লিখছি…","Typing…")+'</div>':"")}
+function send(){var i=$("cq"),t=i.value.trim();if(!t||BUSY)return;CH.push({u:1,t:t,h:esc(t)});i.value="";BUSY=true;logr();
+var msgs=CH.map(function(m){return {role:m.u?"user":"assistant",content:m.t}}).slice(-8);
+fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:msgs})}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d.reply)throw 0;CH.push({u:0,t:d.reply,h:fmt(d.reply)})}).catch(function(){var h=reply(t);CH.push({u:0,t:h.replace(/<[^>]+>/g," "),h:h+'<br><span class="mut">'+T("(অফলাইন সহকারী)","(offline assistant)")+'</span>'})}).then(function(){BUSY=false;logr()})}
+function emg(){var H=[["999","জাতীয় জরুরি সেবা","National Emergency Service","পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স","Police, fire service and ambulance"],["16430","জাতীয় আইনগত সহায়তা","National Legal Aid","সরকারি আইনি সহায়তার হেল্পলাইন","Government legal aid helpline"],["109","নারী ও শিশু নির্যাতন প্রতিরোধ","Violence against Women and Children","নারী ও শিশুর জন্য সহায়তা","Support for women and children"],["1098","শিশু হেল্পলাইন","Child Helpline","বিপদে থাকা শিশুদের জন্য","For children in danger"]];
+var st=L==="en"?["Stay calm and ask for the grounds of arrest (Article 33).","Inform your family or lawyer.","Read any paper carefully before signing.","Demand to be produced before a magistrate within 24 hours.","If tortured, tell the court and ask for a medical examination."]:["শান্ত থাকুন, গ্রেফতারের কারণ জানতে চান (অনুচ্ছেদ ৩৩)।","পরিবার বা আইনজীবীকে খবর দিন।","কাগজে সই করার আগে ভালো করে পড়ুন।","২৪ ঘণ্টার মধ্যে ম্যাজিস্ট্রেটের সামনে হাজির করার দাবি জানান।","নির্যাতন হলে আদালতে জানান ও মেডিকেল পরীক্ষা চান।"];
+return '<p class="mut">'+T('নম্বরগুলো ব্যবহারের আগে সরকারি সূত্রে যাচাই করে নিন।','Please verify these numbers from official sources.')+'</p>'+H.map(function(h){return '<div class="card"><h3>📞 '+h[0]+' - '+T(h[1],h[2])+'</h3><div class="mut">'+T(h[3],h[4])+'</div><div class="row"><a class="btn" style="text-decoration:none" href="tel:'+h[0]+'">'+T('কল করুন','Call')+'</a></div></div>'}).join("")+'<div class="card"><h3>🚔 '+T('গ্রেফতার হলে করণীয়','If you are arrested')+'</h3><ol style="margin:6px 0;padding-left:20px">'+st.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ol></div>'}
+function sav(){var l=ARTS.filter(function(a){return SAV.indexOf(a.n)>-1});return l.length?l.map(artCard).join(""):'<p class="mut">'+T('কিছু সংরক্ষণ করা নেই। যেকোনো অনুচ্ছেদে "☆ সংরক্ষণ" চাপুন।','Nothing saved. Tap "Save" on any article.')+'</p>'}
+function book(i){var l=LW[i];$("app").innerHTML='<div class="card"><h3>'+(L==="en"?l.en:l.n)+'</h3><label>'+T('আপনার নাম','Your name')+'</label><input id="nm"><label>'+T('ফোন নম্বর','Phone number')+'</label><input id="ph" type="tel"><label>'+T('তারিখ','Date')+'</label><input id="dt" type="date"><label>'+T('সংক্ষেপে সমস্যা','Brief problem')+'</label><input id="pr"><div class="row"><button class="btn" onclick="conf('+i+')">'+T('নিশ্চিত করুন','Confirm')+'</button><button class="btn o" onclick="go(\'law\')">'+T('বাতিল','Cancel')+'</button></div><p id="er" class="mut"></p></div>'}
+function conf(i){var n=$("nm").value.trim(),p=$("ph").value.trim(),d=$("dt").value;if(!n||!p||!d){$("er").textContent=T("নাম, ফোন ও তারিখ দিন।","Please enter name, phone and date.");return}
+APPT.push({l:L==="en"?LW[i].en:LW[i].n,n:n,p:p,d:d,r:$("pr").value.trim()});sv();msg=T("আপনার অনুরোধ সংরক্ষিত হয়েছে।","Your request has been saved.");go("appt")}
+function appt(){return (msg?'<div class="ok">✅ '+msg+'</div>':'')+(APPT.length?APPT.map(function(a,i){return '<div class="card"><h3>'+esc(a.l)+'</h3><div>📅 '+esc(a.d)+' • 👤 '+esc(a.n)+' • 📞 '+esc(a.p)+'</div>'+(a.r?'<div class="mut">'+esc(a.r)+'</div>':'')+'<div class="row"><button class="btn o" onclick="del('+i+')">'+T('বাতিল করুন','Cancel')+'</button></div></div>'}).join(""):'<p class="mut">'+T('কোনো অ্যাপয়েন্টমেন্ট নেই। আইনজীবী ট্যাব থেকে বুক করুন।','No bookings yet. Book from the Lawyers tab.')+'</p>')}
+function del(i){APPT.splice(i,1);sv();draw()}
+function draw(){$("nav").innerHTML=TABS.map(function(t){return '<button class="'+(t[0]===cur?'on':'')+'" onclick="go(\''+t[0]+'\')">'+t[1]+' '+T(t[2],t[3])+'</button>'}).join("");
+$("hs").textContent=T("সহজ ভাষায় আইন, অধিকার ও আইনজীবীর সন্ধান","Law, rights and lawyers in simple language");$("lgb").textContent=T("English","বাংলা");document.documentElement.lang=T("bn","en");
+var f={home:home,"const":cons,law:law,court:court,bot:bot,emg:emg,sav:sav,appt:appt}[cur];
+$("app").innerHTML=f()+'<p class="disc">⚠️ '+T('এটি শুধু সাধারণ তথ্যের জন্য, আইনি পরামর্শ নয়। নির্দিষ্ট সমস্যায় যোগ্য আইনজীবীর সাথে কথা বলুন।','This is general information only, not legal advice. For a specific problem, consult a qualified lawyer.')+'</p>';
+if(cur==="home")res();if(cur==="bot")logr()}
+function hs(){var h=location.hash.slice(1);if(TABS.some(function(t){return t[0]===h})){cur=h;draw()}}
+window.addEventListener("hashchange",hs);draw();hs();
+if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js").catch(function(){})}
+</script>
+</body>
+</html>
